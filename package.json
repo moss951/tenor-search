@@ -1,0 +1,12 @@
+{
+  "name": "tenor-search",
+  "version": "1.0.0",
+  "bin": "server.js",
+  "pkg": {
+    "assets": ["public/**/*"]
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "puppeteer": "^24.37.2"
+  }
+}
